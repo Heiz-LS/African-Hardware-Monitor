@@ -1,0 +1,116 @@
+Third-party components bundled, unmodified, as embedded assemblies in AHM.exe. Each component retains its respective license. Source for MPL-covered components is available at the exact repository revision below. The MPL license text applies to all listed MPL components.
+
+BlackSharp.Core 1.0.7 - MPL-2.0
+Copyright: Florian K.
+Source: https://github.com/Blacktempel/BlackSharp/tree/c70b735c6cec123ee8a046ac4a0bc6c606f52cf0
+Package: https://www.nuget.org/packages/BlackSharp.Core/1.0.7
+
+DiskInfoToolkit 1.1.2 - MPL-2.0
+Copyright: Florian K.
+Source: https://github.com/Blacktempel/DiskInfoToolkit/tree/25319eae5781e75bcf141e844ceab2afe94d40ea
+Package: https://www.nuget.org/packages/DiskInfoToolkit/1.1.2
+
+HidSharp 2.6.4 - Apache-2.0
+Copyright: Copyright © 2010-2025 James F. Bellinger <http://software.seekye.com/hidsharp>
+Project: https://software.seekye.com/hidsharp
+Package: https://www.nuget.org/packages/HidSharp/2.6.4
+
+LibreHardwareMonitorLib 0.9.6 - MPL-2.0
+Copyright: LibreHardwareMonitor
+Source: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701
+Package: https://www.nuget.org/packages/LibreHardwareMonitorLib/0.9.6
+
+Microsoft.Bcl.AsyncInterfaces 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/Microsoft.Bcl.AsyncInterfaces/10.0.3
+
+Microsoft.Bcl.HashCode 6.0.0 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/maintenance-packages/tree/d0c2a5a83211e271826172a6b0510c25a52dbd53
+Package: https://www.nuget.org/packages/Microsoft.Bcl.HashCode/6.0.0
+
+RAMSPDToolkit-NDD 1.4.2 - MPL-2.0
+Copyright: Florian K.
+Source: https://github.com/Blacktempel/RAMSPDToolkit/tree/3b47b960e0830fef344624ad5e389675d5f0a1ce
+Package: https://www.nuget.org/packages/RAMSPDToolkit-NDD/1.4.2
+
+System.Buffers 4.6.1 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483
+Package: https://www.nuget.org/packages/System.Buffers/4.6.1
+
+System.CodeDom 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.CodeDom/10.0.3
+
+System.Collections.Immutable 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Collections.Immutable/10.0.3
+
+System.Formats.Nrbf 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Formats.Nrbf/10.0.3
+
+System.IO.Pipelines 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.IO.Pipelines/10.0.3
+
+System.Memory 4.6.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad
+Package: https://www.nuget.org/packages/System.Memory/4.6.3
+
+System.Numerics.Vectors 4.6.1 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/maintenance-packages/tree/6b84308c9ad012f53240d72c1d716d7e42546483
+Package: https://www.nuget.org/packages/System.Numerics.Vectors/4.6.1
+
+System.Reflection.Metadata 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Reflection.Metadata/10.0.3
+
+System.Resources.Extensions 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Resources.Extensions/10.0.3
+
+System.Runtime.CompilerServices.Unsafe 6.1.2 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad
+Package: https://www.nuget.org/packages/System.Runtime.CompilerServices.Unsafe/6.1.2
+
+System.Security.AccessControl 6.0.0 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/runtime/tree/4822e3c3aa77eb82b2fb33c9321f923cf11ddde6
+Package: https://www.nuget.org/packages/System.Security.AccessControl/6.0.0
+
+System.Security.Principal.Windows 5.0.0 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/runtime/tree/cf258a14b70ad9069470a108f13765e0e5988f51
+Package: https://www.nuget.org/packages/System.Security.Principal.Windows/5.0.0
+
+System.Text.Encodings.Web 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Text.Encodings.Web/10.0.3
+
+System.Text.Json 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Text.Json/10.0.3
+
+System.Threading.AccessControl 10.0.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/dotnet/tree/c2435c3e0f46de784341ac3ed62863ce77e117b4
+Package: https://www.nuget.org/packages/System.Threading.AccessControl/10.0.3
+
+System.Threading.Tasks.Extensions 4.6.3 - MIT
+Copyright: © Microsoft Corporation. All rights reserved.
+Source: https://github.com/dotnet/maintenance-packages/tree/f62ca0009b038cab4725a720f386623a969d73ad
+Package: https://www.nuget.org/packages/System.Threading.Tasks.Extensions/4.6.3

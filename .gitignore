@@ -1,0 +1,11 @@
+/build/
+/bin/
+/obj/
+*.exe
+*.dll
+*.pdb
+*.csv
+*probe*.txt
+*hardware-report*.txt
+.vs/
+.idea/
